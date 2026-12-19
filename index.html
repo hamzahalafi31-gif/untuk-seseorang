@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Fithriyah Zahra Fatinah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-deep: #14070e;
+      --bg-mid: #240c18;
+      --bg-card: rgba(30, 11, 21, 0.84);
+      --rose-soft: #f472b6;
+      --rose-muted: #f9a8d4;
+      --gold-soft: #e6c89c;
+      --gold-glow: rgba(230, 200, 156, 0.42);
+      --border-rose: rgba(249, 168, 212, 0.32);
+      --text-bright: #fff5f8;
+      --text-body: #ebd9e1;
+      --text-muted: #b898a6;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      min-height: 100dvh;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(244, 114, 182, 0.2), transparent 44%),
+        radial-gradient(circle at 82% 80%, rgba(190, 24, 93, 0.28), transparent 50%),
+        linear-gradient(155deg, var(--bg-deep) 0%, #0d0409 100%);
+      min-height: 100dvh;
+      color: var(--text-body);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 16px;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* ========== CAHAYA AURORA ROSE-GOLD ========== */
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(100px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.25;
+      animation: floatOrb 16s ease-in-out infinite alternate;
+    }
+    .orb-1 { width: 460px; height: 460px; background: #db2777; top: -130px; left: -120px; }
+    .orb-2 { width: 420px; height: 420px; background: #f472b6; bottom: -140px; right: -100px; animation-delay: -6s; opacity: 0.18; }
+    .orb-3 { width: 320px; height: 320px; background: var(--gold-soft); top: 42%; left: 55%; opacity: 0.12; animation-delay: -10s; }
+
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(40px, 30px) scale(1.1); }
+      100% { transform: translate(-25px, 45px) scale(0.95); }
+    }
+
+    /* ========== BINTANG & BINTANG JATUH ========== */
+    .star {
+      position: fixed;
+      background: radial-gradient(circle, rgba(255, 228, 238, 0.95) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+      animation: twinkle ease-in-out infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.12; transform: scale(0.7); }
+      50% { opacity: 0.92; transform: scale(1.3); }
+    }
+
+    .shooting-star {
+      position: fixed;
+      width: 110px;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(255,241,246,0.95), rgba(244,114,182,0.45), transparent);
+      border-radius: 99px;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0;
+      transform: rotate(-35deg);
+      animation: shoot 1.4s ease-out forwards;
+    }
+
+    @keyframes shoot {
+      0% { opacity: 0; transform: translate(0, 0) rotate(-35deg) scaleX(0.4); }
+      15% { opacity: 0.9; }
+      100% { opacity: 0; transform: translate(-380px, 260px) rotate(-35deg) scaleX(1.2); }
+    }
+
+    /* ========== GARIS PROGRES BACA ========== */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3.5px;
+      width: 0%;
+      background: linear-gradient(90deg, #ec4899, #f9a8d4, var(--gold-soft));
+      box-shadow: 0 0 12px rgba(244, 114, 182, 0.8);
+      z-index: 1000;
+      transition: width 0.1s ease-out;
+      display: none;
+    }
+
+    /* ========== TOMBOL MUSIK + EQUALIZER ========== */
+    .music-btn {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 999;
+      background: rgba(30, 11, 21, 0.92);
+      backdrop-filter: blur(12px);
+      color: var(--text-bright);
+      border: 1px solid rgba(249, 168, 212, 0.48);
+      padding: 10px 18px;
+      border-radius: 99px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
+      transition: all 0.25s ease;
+    }
+
+    .music-btn:hover {
+      background: rgba(157, 23, 77, 0.85);
+      transform: translateY(-2px);
+    }
+
+    .eq {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+    }
+    .eq span {
+      width: 2.5px;
+      height: 4px;
+      background: var(--gold-soft);
+      border-radius: 2px;
+      animation: eqBounce 0.9s ease-in-out infinite;
+    }
+    .eq span:nth-child(2) { animation-delay: 0.2s; }
+    .eq span:nth-child(3) { animation-delay: 0.4s; }
+    .music-btn.paused .eq span { animation: none; height: 3px; opacity: 0.45; }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 4px; }
+      50% { height: 12px; }
+    }
+
+    /* ================= 1. LAYAR PEMBUKA ================= */
+    .cover-screen {
+      position: relative;
+      z-index: 10;
+      max-width: 490px;
+      width: 100%;
+      background: var(--bg-card);
+      backdrop-filter: blur(20px);
+      padding: 18px;
+      border-radius: 20px;
+      border: 1px solid var(--border-rose);
+      box-shadow:
+        0 40px 95px rgba(0, 0, 0, 0.72),
+        0 0 40px rgba(244, 114, 182, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      animation: cardBreath 5.2s ease-in-out infinite;
+      transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes cardBreath {
+      0%, 100% { box-shadow: 0 40px 95px rgba(0,0,0,0.72), 0 0 32px rgba(244,114,182,0.12); }
+      50% { box-shadow: 0 45px 105px rgba(0,0,0,0.78), 0 0 56px rgba(230,200,156,0.22); }
+    }
+
+    .cover-inner {
+      border: 1px solid rgba(249, 168, 212, 0.16);
+      border-radius: 14px;
+      padding: 58px 30px;
+      text-align: center;
+      position: relative;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(13, 4, 9, 0.28));
+    }
+
+    .corner {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      border-color: var(--gold-soft);
+      border-style: solid;
+      opacity: 0.78;
+    }
+    .corner.tl { top: 12px; left: 12px; border-width: 1.5px 0 0 1.5px; }
+    .corner.tr { top: 12px; right: 12px; border-width: 1.5px 1.5px 0 0; }
+    .corner.bl { bottom: 12px; left: 12px; border-width: 0 0 1.5px 1.5px; }
+    .corner.br { bottom: 12px; right: 12px; border-width: 0 1.5px 1.5px 0; }
+
+    .eyebrow-light {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 3.4px;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 28px;
+      display: block;
+    }
+
+    /* Stempel F dengan cincin halo berputar */
+    .seal-wrapper {
+      position: relative;
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .seal-halo {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1px dashed rgba(230, 200, 156, 0.65);
+      animation: spinSlow 14s linear infinite;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .seal {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #fce7f3 0%, #e6c89c 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 34px;
+      font-weight: 700;
+      color: var(--bg-deep);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45), 0 0 24px var(--gold-glow), inset 0 2px 4px rgba(255, 255, 255, 0.6);
+      animation: pulseSeal 3.2s ease-in-out infinite;
+    }
+
+    @keyframes pulseSeal {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+
+    .cover-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      font-weight: 600;
+      color: var(--text-bright);
+      line-height: 1.18;
+      margin-bottom: 14px;
+    }
+
+    .cover-subtitle {
+      font-size: 13.8px;
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--text-muted);
+      max-width: 345px;
+      margin: 0 auto 38px;
+    }
+
+    /* Tombol Buka dengan efek Shimmer */
+    .btn-open {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #f472b6, #db2777);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 15px 42px;
+      border-radius: 99px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 14px 32px rgba(219, 39, 119, 0.42);
+      transition: all 0.3s ease;
+    }
+
+    .btn-open::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.48), transparent);
+      transform: skewX(-22deg);
+      animation: shimmer 3.5s infinite;
+    }
+
+    @keyframes shimmer {
+      0% { left: -120%; }
+      45%, 100% { left: 160%; }
+    }
+
+    .btn-open:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 18px 38px rgba(244, 114, 182, 0.5);
+    }
+
+    /* ================= 2. KERTAS SURAT VELVET ROSE GLASS ================= */
+    .letter-wrapper {
+      display: none;
+      max-width: 720px;
+      width: 100%;
+      background: var(--bg-card);
+      backdrop-filter: blur(22px);
+      padding: 18px;
+      border-radius: 20px;
+      border: 1px solid var(--border-rose);
+      box-shadow:
+        0 40px 100px rgba(0, 0, 0, 0.74),
+        0 0 42px rgba(244, 114, 182, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      position: relative;
+      z-index: 5;
+      animation: revealLetter 1s cubic-bezier(0.22, 1, 0.36, 1) forwards, cardBreath 6s ease-in-out infinite 1s;
+    }
+
+    @keyframes revealLetter {
+      from { opacity: 0; transform: translateY(36px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .letter-inner {
+      border: 1px solid rgba(249, 168, 212, 0.16);
+      border-radius: 14px;
+      padding: 56px 48px;
+      position: relative;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(13, 4, 9, 0.32));
+    }
+
+    .doc-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .eyebrow-dark {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .doc-header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--text-bright);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .doc-header .meta {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      letter-spacing: 0.3px;
+    }
+
+    .ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .ornament::before, .ornament::after {
+      content: "";
+      width: 82px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--rose-muted), transparent);
+    }
+
+    .ornament span {
+      color: var(--gold-soft);
+      font-size: 15px;
+      animation: twinkle 2.4s ease-in-out infinite;
+    }
+
+    /* Animasi Scroll Reveal untuk paragraf */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-item.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Isi Surat */
+    .letter-body {
+      font-size: 15.2px;
+      line-height: 1.98;
+      color: var(--text-body);
+    }
+
+    .letter-body .salutation {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--rose-muted);
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    .letter-body p {
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .letter-body em {
+      color: #fbcfe8;
+    }
+
+    .quote-highlight {
+      margin: 34px 0;
+      padding: 26px 30px;
+      border-left: 3.5px solid var(--gold-soft);
+      border-radius: 0 12px 12px 0;
+      background: linear-gradient(90deg, rgba(244, 114, 182, 0.14), rgba(230, 200, 156, 0.06));
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 21.5px;
+      font-style: italic;
+      line-height: 1.66;
+      color: var(--text-bright);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+    }
+
+    .signature-block {
+      margin-top: 42px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(249, 168, 212, 0.18);
+      text-align: right;
+    }
+
+    .signature-block .closing {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .signature-block .name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-weight: 700;
+      font-style: italic;
+      background: linear-gradient(90deg, var(--rose-muted), var(--gold-soft));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Doa Interaktif */
+    .wishes-section {
+      margin-top: 44px;
+      padding-top: 32px;
+      border-top: 1px dashed rgba(249, 168, 212, 0.26);
+    }
+
+    .wishes-label {
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 20px;
+    }
+
+    .wishes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .wish-btn {
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(249, 168, 212, 0.28);
+      border-radius: 10px;
+      padding: 15px 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.7px;
+      color: var(--text-bright);
+      cursor: pointer;
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .wish-btn:hover {
+      transform: translateY(-3px);
+      border-color: var(--rose-soft);
+      box-shadow: 0 8px 20px rgba(244, 114, 182, 0.22);
+    }
+
+    .wish-btn.active {
+      background: linear-gradient(135deg, #db2777, #be185d);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(219, 39, 119, 0.38);
+    }
+
+    .wish-panel {
+      display: none;
+      margin-top: 18px;
+      padding: 22px 26px;
+      border-radius: 12px;
+      background: rgba(244, 114, 182, 0.09);
+      border: 1px solid rgba(249, 168, 212, 0.25);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19.5px;
+      line-height: 1.7;
+      color: var(--text-bright);
+      text-align: center;
+      animation: fadePop 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes fadePop {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Tombol Pelukan */
+    .footer-action {
+      margin-top: 38px;
+      text-align: center;
+    }
+
+    .btn-hug {
+      background: transparent;
+      color: var(--text-bright);
+      border: 1px solid rgba(249, 168, 212, 0.6);
+      border-radius: 99px;
+      padding: 15px 38px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn-hug:hover {
+      background: linear-gradient(135deg, #db2777, #f472b6);
+      border-color: transparent;
+      color: #ffffff;
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 14px 30px rgba(244, 114, 182, 0.4);
+    }
+
+    .btn-hug:active {
+      transform: scale(0.96);
+    }
+
+    .hug-note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Kelopak jatuh */
+    .petal {
+      position: fixed;
+      top: -8vh;
+      pointer-events: none;
+      z-index: 99;
+      opacity: 0.9;
+      animation: fallPetal linear forwards;
+    }
+
+    @keyframes fallPetal {
+      0% { transform: translateY(0) translateX(0) rotate(0deg); opacity: 0.92; }
+      50% { transform: translateY(55vh) translateX(24px) rotate(160deg); }
+      100% { transform: translateY(112vh) translateX(-18px) rotate(340deg); opacity: 0.08; }
+    }
+
+    /* Letusan hati saat kirim pelukan */
+    .burst-item {
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      font-size: 18px;
+      animation: burstFly 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes burstFly {
+      0% { opacity: 1; transform: translate(0, 0) scale(0.6); }
+      100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(1.35); }
+    }
+
+    /* ================= OPTIMASI KHUSUS LAYAR HP ================= */
+    html, body {
+      overflow-x: hidden;
+      min-height: 100dvh;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 18px 12px 92px;
+        align-items: flex-start;
+      }
+
+      /* Layar pembuka */
+      .cover-screen {
+        padding: 12px;
+        border-radius: 16px;
+        margin: auto 0;
+      }
+      .cover-inner {
+        padding: 40px 20px;
+        border-radius: 12px;
+      }
+      .cover-title {
+        font-size: 29px;
+        line-height: 1.24;
+      }
+      .cover-subtitle {
+        font-size: 13.5px;
+        line-height: 1.78;
+        margin-bottom: 28px;
+      }
+      .btn-open {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 11px;
+        letter-spacing: 1.6px;
+      }
+
+      /* Kertas surat */
+      .letter-wrapper {
+        padding: 10px;
+        border-radius: 16px;
+      }
+      .letter-inner {
+        padding: 28px 18px;
+        border-radius: 12px;
+      }
+      .corner {
+        width: 14px;
+        height: 14px;
+      }
+
+      /* Judul & subjudul */
+      .doc-header {
+        margin-bottom: 26px;
+      }
+      .doc-header h1 {
+        font-size: 29px;
+        line-height: 1.2;
+      }
+      .doc-header .meta {
+        font-size: 12.5px;
+        line-height: 1.5;
+      }
+
+      /* Isi surat */
+      .letter-body {
+        font-size: 14.5px;
+        line-height: 1.88;
+      }
+      .letter-body .salutation {
+        font-size: 21px;
+        line-height: 1.4;
+        margin-bottom: 18px;
+      }
+      .letter-body p {
+        text-align: left;
+        margin-bottom: 16px;
+      }
+      .quote-highlight {
+        margin: 24px 0;
+        padding: 18px 16px;
+        font-size: 17.5px;
+        line-height: 1.62;
+      }
+      .signature-block .name {
+        font-size: 26px;
+      }
+
+      /* Tombol doa & pelukan */
+      .wishes-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .wish-btn {
+        padding: 13px 12px;
+        font-size: 12.5px;
+      }
+      .wish-panel {
+        padding: 18px 16px;
+        font-size: 17.5px;
+      }
+      .btn-hug {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 11px;
+        letter-spacing: 1.4px;
+      }
+
+      /* Tombol musik melayang ramping di pojok */
+      .music-btn {
+        bottom: 14px;
+        right: 14px;
+        padding: 9px 14px;
+        font-size: 11px;
+        gap: 7px;
+      }
+
+      /* Ringankan blur aurora agar HP tidak lag */
+      .orb {
+        filter: blur(70px);
+      }
+    }
+
+    @media (max-width: 380px) {
+      .cover-title { font-size: 25px; }
+      .doc-header h1 { font-size: 25px; }
+      .letter-body { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cahaya Aurora -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Pemutar Musik Latar (taruh musik.mp3 di folder untuk-fithriyah) -->
+  <audio id="bgMusic" loop>
+    <source src="musik.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+    <span class="eq"><span></span><span></span><span></span></span>
+    <span id="musicText">Musik: Nyala</span>
+  </button>
+
+  <!-- 1. Layar Pembuka -->
+  <div class="cover-screen" id="coverScreen">
+    <div class="cover-inner">
+      <div class="corner tl"></div>
+      <div class="corner tr"></div>
+      <div class="corner bl"></div>
+      <div class="corner br"></div>
+
+      <span class="eyebrow-light">Surat Spesial</span>
+
+      <div class="seal-wrapper">
+        <div class="seal-halo"></div>
+        <div class="seal">F</div>
+      </div>
+
+      <h2 class="cover-title">Untuk Fithriyah Zahra Fatinah</h2>
+      <p class="cover-subtitle">
+        Sebuah ruang kecil yang kutulis dengan tulus untuk seseorang yang kehadirannya selalu membawa ketenangan dan rasa syukur.
+      </p>
+      <button class="btn-open" onclick="bukaSurat()">Buka Surat</button>
+    </div>
+  </div>
+
+  <!-- 2. Isi Surat Utama -->
+  <div class="letter-wrapper" id="letterWrapper">
+    <div class="letter-inner">
+      <div class="corner tl"></div>
+      <div class="corner tr"></div>
+      <div class="corner bl"></div>
+      <div class="corner br"></div>
+
+      <header class="doc-header reveal-item">
+        <span class="eyebrow-dark">Sebuah Pesan dari Hati</span>
+        <h1>Untuk Umma</h1>
+        <div class="meta">Dari Hamzah, untuk Fithriyah Zahra Fatinah tersayang</div>
+        <div class="ornament"><span>✦</span></div>
+      </header>
+
+      <article class="letter-body">
+        <p class="salutation reveal-item">Assalamu’alaikum warahmatullahi wabarakatuh, Umma tersayang...</p>
+
+        <p class="reveal-item">
+          Mungkin surat sederhana ini datang tanpa momen yang terlalu ramai, tanpa kembang api, dan tanpa perayaan
+          yang megah. Tapi percayalah, Umma—setiap kata, setiap titik, dan setiap kalimat di dalam surat ini kutulis
+          perlahan-lahan dengan penuh rasa tulus dari lubuk hati yang paling dalam. Di antara sekian banyak hal yang
+          datang dan pergi setiap hari, aku cuma ingin meluangkan waktu sejenak untuk mengucapkan sesuatu yang mungkin
+          jarang sempat kusampaikan secara utuh: <em>terima kasih karena sudah lahir, bertahan, dan hadir dalam hidupku.</em>
+        </p>
+
+        <p class="reveal-item">
+          Jujur saja, aku tidak pernah menyangka bahwa mengenal Umma bisa membawa begitu banyak warna yang begitu
+          tenang dan hangat. Di tengah hari-hari yang kadang terasa berat, melelahkan, atau penuh pikiran yang
+          ramai sekali, mengingat nama Umma saja sering kali sudah cukup untuk membuat hatiku sedikit lebih lapang.
+          Umma punya cara yang sederhana tapi istimewa untuk membuat segalanya terasa lebih bermakna—lewat tawa kecilmu,
+          lewat caramu bercerita, bahkan lewat kehadiranmu yang mungkin tidak pernah Umma sadari betapa berharganya
+          bagi orang di sekitarmu, terutama bagiku.
+        </p>
+
+        <p class="reveal-item">
+          Dan sekarang... <em>Umma sebentar lagi lulus dari pondok nih.</em> Rasanya campur aduk sekali membayangkannya.
+          Ada rasa bangga yang besar sekali, ada rasa haru yang sulit dijelaskan dengan kata-kata, tapi juga ada sedikit
+          rasa sedih karena sebuah fase panjang dalam hidup Umma akhirnya akan segera berakhir. Aku tahu betul, Umma...
+          bertahan di pondok sampai titik ini bukan hal yang mudah. Pasti banyak sekali malam-malam panjang yang Umma
+          lewati dengan menahan tangis sendirian. Pasti banyak sekali rindu rumah, rindu keluarga, dan lelahnya
+          menghafal serta menghadapi ujian yang tidak pernah Umma ceritakan kepada siapa pun.
+        </p>
+
+        <p class="reveal-item">
+          Banyak sekali hari di mana mungkin Umma merasa ingin menyerah, merasa capek sekali, atau merasa tidak kuat
+          lagi. Tapi coba lihat sekarang—Umma berhasil melewatinya. Umma bertahan sejauh ini, melangkah selangkah
+          demi selangkah, sampai akhirnya hari kelulusan itu benar-benar berada di depan mata. Aku bangga sekali sama
+          Umma. Sungguh, aku bangga melihat betapa kuatnya hati Umma selama ini.
+        </p>
+
+        <div class="quote-highlight reveal-item">
+          “Sebentar lagi Umma akan melangkah keluar dari gerbang pondok menuju dunia yang lebih luas. Jangan pernah
+          takut ya, Umma—karena di setiap langkah barumu, selalu ada doa tulus yang menyertaimu dan seseorang yang
+          akan selalu ada untukmu, apa pun yang terjadi.”
+        </div>
+
+        <p class="reveal-item">
+          Semoga nanti Umma bisa baik-baik aja ya, selalu diberi kelancaran, dan dimudahkan dalam segala hal.
+          Jujur, salah satu hal yang paling sering kudoakan adalah semoga dunia di luar pondok nanti memperlakukan
+          Umma dengan sangat lembut. Tapi kalaupun nanti ada hari-hari di mana dunia terasa tidak ramah, di mana
+          rencana Umma tidak berjalan sesuai harapan, atau di mana Umma merasa bingung, takut, lelah, dan merasa
+          sendirian... tolong ingat satu hal ini baik-baik: <em>aku bakal ada selalu untuk Umma.</em>
+        </p>
+
+        <p class="reveal-item">
+          Kapan pun Umma capek dan butuh tempat untuk pulang atau sekadar bercerita tanpa takut dihakimi, aku akan
+          selalu ada di sini untuk mendengarkan. Kapan pun air mata Umma jatuh dan dunia terasa terlalu bising,
+          jangan pernah merasa sendirian ya—karena di satu sudut dunia ini, selalu ada aku yang tulus mendoakan
+          kebaikan Umma, yang siap menemani Umma melewati hari-hari sulit, dan yang selalu ingin melihat Umma
+          tersenyum lega lagi.
+        </p>
+
+        <p class="reveal-item">
+          Kalau suatu hari Umma merasa terlalu berat dengan apa yang sedang dijalani, tolong berhenti sejenak dan
+          istirahat ya. Jangan terlalu keras pada diri sendiri. Jangan membandingkan langkah Umma dengan siapa pun,
+          karena setiap orang punya waktunya masing-masing untuk mekar. Umma itu sudah jauh lebih kuat daripada yang
+          Umma kira. Umma sangat berharga, Umma sangat layak untuk dicintai dengan tulus, dan Umma pantas mendapatkan
+          seluruh ketenangan serta kebahagiaan yang terbaik di dunia ini.
+        </p>
+
+        <p class="reveal-item">
+          Terima kasih ya, Umma... karena sudah menjadi sosok yang baik, sabar, hangat, dan begitu istimewa.
+          Di setiap doa terbaikku, aku memohon kepada Allah Subhanahu wa Ta’ala agar senantiasa menjaga dan melindungi
+          Umma di mana pun kaki Umma melangkah. Semoga Allah memberkahi setiap ilmu yang Umma pelajari di pondok,
+          menyehatkan badan Umma, melapangkan hati Umma, melancarkan segala urusan serta cita-cita Umma setelah lulus
+          nanti, dan mengganti setiap tetes air mata serta lelah Umma dengan kebahagiaan yang berlimpah—hal-hal indah
+          yang bahkan tidak pernah Umma bayangkan sebelumnya.
+        </p>
+
+        <p class="reveal-item">
+          Jaga kesehatan selalu ya, Umma. Jangan lupa makan teratur, tidur yang cukup, dan teruslah menjadi Umma
+          yang baik dan bercahaya seperti yang selalu kukenal. Selamat menyongsong hari kelulusanmu, Fithriyah Zahra
+          Fatinah. Aku sayang sekali sama Umma—selalu, dan selamanya.
+        </p>
+
+        <div class="signature-block reveal-item">
+          <div class="closing">Dengan segenap doa, rindu, dan rasa sayang yang tulus,</div>
+          <div class="name">Hamzah</div>
+        </div>
+      </article>
+
+      <section class="wishes-section reveal-item">
+        <div class="wishes-label">Tiga Doa Baik untuk Umma</div>
+        <div class="wishes-grid">
+          <button class="wish-btn" onclick="tampilDoa(0, this)">Untuk Hati</button>
+          <button class="wish-btn" onclick="tampilDoa(1, this)">Untuk Kelulusan</button>
+          <button class="wish-btn" onclick="tampilDoa(2, this)">Untuk Masa Depan</button>
+        </div>
+        <div class="wish-panel" id="wishPanel"></div>
+      </section>
+
+      <div class="footer-action reveal-item">
+        <button class="btn-hug" onclick="kirimPelukan(event)">Kirim Pelukan & Doa untuk Umma</button>
+        <div class="hug-note" id="hugNote">Tekan tombol di atas untuk mengirim doa hangat dari Hamzah.</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const bgMusic = document.getElementById('bgMusic');
+    const musicBtn = document.getElementById('musicBtn');
+    const musicText = document.getElementById('musicText');
+
+    // Membuat efek bintang berkilau lembut
+    for (let i = 0; i < 42; i++) {
+      const s = document.createElement('div');
+      s.className = 'star';
+      const size = Math.random() * 3.8 + 1.4;
+      s.style.width = size + 'px';
+      s.style.height = size + 'px';
+      s.style.top = Math.random() * 100 + 'vh';
+      s.style.left = Math.random() * 100 + 'vw';
+      s.style.animationDuration = (Math.random() * 3 + 2.2) + 's';
+      s.style.animationDelay = (Math.random() * 4) + 's';
+      document.body.appendChild(s);
+    }
+
+    // Bintang jatuh lembut sesekali
+    setInterval(() => {
+      const st = document.createElement('div');
+      st.className = 'shooting-star';
+      st.style.top = (Math.random() * 45) + 'vh';
+      st.style.left = (60 + Math.random() * 45) + 'vw';
+      document.body.appendChild(st);
+      setTimeout(() => st.remove(), 1500);
+    }, 5200);
+
+    // Observer untuk animasi muncul saat di-scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    function bukaSurat() {
+      const cover = document.getElementById('coverScreen');
+      const letter = document.getElementById('letterWrapper');
+      const bar = document.getElementById('progressBar');
+
+      cover.style.opacity = '0';
+      cover.style.transform = 'scale(0.92) translateY(-16px)';
+
+      bgMusic.volume = 0.58;
+      bgMusic.play().then(() => {
+        musicBtn.style.display = 'inline-flex';
+      }).catch(() => {});
+
+      setTimeout(() => {
+        cover.style.display = 'none';
+        letter.style.display = 'block';
+        bar.style.display = 'block';
+        jatuhkanKelopak(32);
+
+        document.querySelectorAll('.reveal-item').forEach((el, i) => {
+          setTimeout(() => observer.observe(el), i * 60);
+        });
+      }, 550);
+    }
+
+    function toggleMusic() {
+      if (bgMusic.paused) {
+        bgMusic.play();
+        musicBtn.classList.remove('paused');
+        musicText.textContent = 'Musik: Nyala';
+      } else {
+        bgMusic.pause();
+        musicBtn.classList.add('paused');
+        musicText.textContent = 'Musik: Mati';
+      }
+    }
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+      const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+      document.getElementById('progressBar').style.width = progress + '%';
+    });
+
+    const doaList = [
+      "“Ya Allah, tenangkanlah hati Umma, jauhkan ia dari segala gelisah dan sedih, serta penuhi harinya dengan kebahagiaan yang tulus.”",
+      "“Ya Allah, berkahilah setiap ilmu yang Umma pelajari di pondok, lancarkan proses kelulusannya, dan mudahkanlah setiap langkahnya setelah keluar nanti.”",
+      "“Ya Allah, jagalah Umma agar selalu baik-baik saja di mana pun ia berada. Kabulkanlah segala doa dan cita-cita baiknya, serta pertemukan ia dengan segala hal indah yang terbaik menurut-Mu.”"
+    ];
+
+    function tampilDoa(idx, btn) {
+      document.querySelectorAll('.wish-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const panel = document.getElementById('wishPanel');
+      panel.style.display = 'none';
+      void panel.offsetWidth;
+      panel.textContent = doaList[idx];
+      panel.style.display = 'block';
+    }
+
+    let pelukCount = 0;
+    function kirimPelukan(e) {
+      pelukCount++;
+      document.getElementById('hugNote').textContent =
+        `Pelukan & doa ke-${pelukCount} terkirim untuk Umma tersayang! Aku bakal selalu ada untuk Umma. 🤍`;
+      jatuhkanKelopak(18);
+      ledakanHati(e.clientX, e.clientY);
+    }
+
+    function ledakanHati(x, y) {
+      const icons = ['💗', '✨', '🤍', '✦'];
+      for (let i = 0; i < 12; i++) {
+        const el = document.createElement('div');
+        el.className = 'burst-item';
+        el.textContent = icons[i % icons.length];
+        el.style.left = x + 'px';
+        el.style.top = y + 'px';
+        const angle = (Math.PI * 2 * i) / 12;
+        const dist = 60 + Math.random() * 65;
+        el.style.setProperty('--tx', Math.cos(angle) * dist + 'px');
+        el.style.setProperty('--ty', Math.sin(angle) * dist - 20 + 'px');
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 1100);
+      }
+    }
+
+    function jatuhkanKelopak(jumlah) {
+      const symbols = ['✦', '❀', '✿', '✧'];
+      const colors = ['#f9a8d4', '#fce7f3', '#e6c89c', '#f472b6'];
+      for (let i = 0; i < jumlah; i++) {
+        setTimeout(() => {
+          const el = document.createElement('div');
+          el.className = 'petal';
+          el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+          el.style.left = Math.random() * 100 + 'vw';
+          el.style.color = colors[i % colors.length];
+          el.style.fontSize = (Math.random() * 10 + 12) + 'px';
+          el.style.animationDuration = (Math.random() * 3 + 4.5) + 's';
+          document.body.appendChild(el);
+          setTimeout(() => el.remove(), 8000);
+        }, i * 120);
+      }
+    }
+  </script>
+
+</body>
+</html>
